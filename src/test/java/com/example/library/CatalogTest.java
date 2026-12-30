@@ -22,4 +22,9 @@ class CatalogTest {
     void count() {
         assertEquals(2, make().count());
     }
+
+@Test
+void anyCase() {
+    assertEquals(1, make().byAuthor("tolkien").size());
+}
 }
