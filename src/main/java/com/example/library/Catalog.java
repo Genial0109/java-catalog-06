@@ -14,7 +14,7 @@ public class Catalog {
     public List<Book> byAuthor(String author) {
         List<Book> found = new ArrayList<>();
         for (Book book : books) {
-            if (book.author().equals(author)) {
+            if (book.author().equalsIgnoreCase(author)) {
                 found.add(book);
             }
         }
